@@ -1,0 +1,94 @@
+{
+	"info": {
+		"_postman_id": "a2c1f0b5-7c3e-4d5f-8c3e-4d5f8c3e4d5f",
+		"name": "GitHub Profile Analyzer",
+		"description": "API collection for the GitHub Profile Analyzer Node.js application.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/health",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"health"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Analyze and Save Profile",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/profiles/octocat",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"profiles",
+						"octocat"
+					]
+				},
+				"description": "Fetches data for the given username from GitHub API and stores it in the MySQL database."
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Profiles",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/profiles",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"profiles"
+					]
+				},
+				"description": "Retrieves all profiles stored in the database."
+			},
+			"response": []
+		},
+		{
+			"name": "Get Single Profile",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/profiles/octocat",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"profiles",
+						"octocat"
+					]
+				},
+				"description": "Retrieves the stored data for a specific username from the database."
+			},
+			"response": []
+		}
+	]
+}
